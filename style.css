@@ -1,0 +1,432 @@
+*
+{
+    margin: 0;padding: 0;box-sizing: border-box;
+}
+html,body{
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 75px;
+    background-color: whitesmoke; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+nav .logo img {
+    position: absolute;
+    height: 40px;
+    left: 80px;
+    top: 20px;
+}
+
+/* Nav links */
+.nav-links {
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    left: 200px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgb(85, 66, 66);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: color 0.3s;
+    
+}
+
+.nav-links a:hover {
+    color: grey;
+    text-decoration: underline solid brown;
+}
+
+/* Search form */
+#search-form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+#search-form>img {
+    position: absolute;
+    right: 430px;
+    z-index: 1;
+}
+
+
+#search-form input {
+    padding: 8px 12px;
+    border-radius: 50px;
+    border: 1px solid #ccc;
+    width: 260px;
+    outline: none;
+    position: absolute;
+    right: 200px;
+    padding-left: 40px;
+    
+}
+
+/* Profile icon */
+#profile {
+    height: 30px;
+    cursor: pointer;
+    position: absolute;
+    right: 100px;
+    top:20px;
+}
+
+#green{
+    background-color: rgb(29,58,49);
+    height: 80px;
+    display: flex;
+    align-items: center;
+    margin-top: 85px;
+
+}
+#green>button{
+    text-transform: capitalize;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;    
+    background-color:rgb(29,58,49);
+    padding: 6px;
+    border-radius: 50px;
+    text-align: justify;
+    display: flex;
+    justify-content: center;
+    margin-left: 1250px;
+    border: white solid 1px;
+    width: 100px;
+
+}
+
+.card{
+    height: 220px;
+    width: 85%;
+    background-image: linear-gradient(to top right,rgb(169,72,38),rgb(253,242,194),rgb(249,226,132),rgb(227,184,121));
+    margin-top: 40px;
+    margin-left: 100px;
+    border-radius: 10px;
+    box-shadow: 1px 2px 4px;
+    position: relative;
+}
+.card>img{
+    position: absolute;
+    top: 10px;
+    height: 210px;
+    left: 5px;
+}
+.card>h3,h5{
+    margin-left: 150px;
+    position: relative;
+}
+.card>h3,h5{
+    margin-left: 150px;
+    position:absolute;
+    margin-top: 60px;
+}
+.card{
+    position: relative;
+}
+.card>#km>button{
+    background-color: rgb(1,117,74);
+    /* margin-top: 70px;
+    margin-right: 1px; */
+    position: absolute;
+    padding: 16px;
+    border-radius: 50px;
+    width: 200px;
+    color: white;
+    border:0px ;
+    right: 30px;
+    bottom: 30px;
+}
+
+h2{
+   margin-left: 110px;
+}
+.menu {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.item >h4{
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  right: 25px;
+}
+
+.item img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+}
+
+.item img:hover{
+    /* transform: scale(0.9); */
+    border: 4px solid  rgb(1,117,74);
+}
+
+#bg{
+    background-color: rgb(237,235,233);
+    height: 300px;
+    margin-top: 90px;
+    position: relative;
+}
+#box{
+    background-color: white;
+    height: 160px;
+    width: 400px;
+    margin-left: 80px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 1px 1px;
+    position: relative;
+}
+#small{
+    height: 86px;
+    border-radius: 5px;
+    margin-left: 30px;
+    top: 40px;
+    margin-bottom: 30px;
+}
+h4{
+    margin-left: 40px;
+   
+}
+#jc{
+    position: relative;
+    left: 130px;
+    bottom: 50px;
+}
+#tall{
+    position: relative;
+    left: 130px;
+    bottom: 48px;
+}
+#v{
+    position: relative;
+    left: 45px;
+    bottom: 50px;
+    height: 15px;
+}
+#v1{
+    height: 80px;
+    position: relative;
+    left: 30px;
+    top: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+#rs{
+    position: relative;
+    bottom: 20px;
+}
+#bg>#lfr{
+    position: absolute;
+    right:0px;
+    top:0px;
+    height:80px;
+
+
+
+}
+
+
+.bg2{
+    background-color: rgb(237,235,233);
+    height: 600px;
+}
+
+#H{
+    position: relative;
+    top: 30px;
+}
+#blackc{
+    height: 450px;
+   width: 1200px;
+   border-radius: 5px;
+   position: relative;
+   top: 20px;
+}
+
+
+#art{
+    position: relative;
+    bottom: 200px;
+    left: 20px;
+    color: white;
+}
+#mas{
+   position: relative;
+    bottom: 180px;
+    left: 130px;
+    color: white;
+} 
+#lr{
+    position: relative;
+    bottom: 150px;
+    left: 130px;
+    color: black;
+    padding: 5px;
+    width: 150px;
+    border-radius: 40px;
+} 
+
+.foot{
+    background-color: rgb(13,56,44);
+    height: 600px;
+}
+
+
+.footer {
+  background-color: #0f3d2e;
+  padding: 60px 80px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  gap: 80px;
+}
+
+.footer-logo img {
+  width: 60px;
+}
+
+.footer-column h4 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 18px;
+  margin-left: 40px;
+}
+
+.footer-column a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-bottom: 18px;
+  position: relative;
+  width: fit-content;
+  left: 40px;
+}
+
+/* #blackc:hover{
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+} */
+ /* #blackc {
+    position: relative;
+    display: inline-block;
+}
+
+#blackc img {
+    display: block;
+}
+
+/* overlay */
+/* #blackc::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%; */
+
+    /* black opacity gradient (darker at bottom) */
+    /* background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0)
+    );
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+} */ */
+
+/* hover effect */
+/* #blackc:hover::after {
+    opacity: 1;
+    cursor: pointer;
+} */
+ .img-wrapper {
+    position: relative;
+    display: inline-block;
+    width : 150px;
+}
+
+#blackc {
+    display: block;
+}
+
+/* overlay */
+.img-wrapper::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.6),
+        rgba(0, 0, 0, 0)
+    );
+
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+}
+
+.img-wrapper:hover::after {
+    opacity: 1;
+    cursor: pointer;
+}
+
+
+
+.nav>#f>#profile{
+    position: fixed;
+}
+
+#os{
+    position: relative;
+    right: 700px;
+}
+#play{
+     position: relative;
+    right: 700px;
+}
+
+#linkk{
+    color: white;
+}
+
+#copy{
+    position: relative;
+    right: 400px;
+    color: white;
+    letter-spacing: 1px;
+}
+
+#bar{
+    text-decoration: underline 3px solid green;
+}

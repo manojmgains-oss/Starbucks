@@ -1,0 +1,132 @@
+*
+{
+    margin: 0;padding: 0;box-sizing: border-box;
+}
+html,body{
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 75px;
+    background-color: whitesmoke; 
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+nav .logo img {
+    position: absolute;
+    height: 40px;
+    left: 80px;
+    top: 20px;
+}
+
+/* Nav links */
+.nav-links {
+    display: flex;
+    gap: 30px;
+    position: absolute;
+    left: 200px;
+}
+.nav-links a {
+    text-decoration: none;
+    color: rgb(85, 66, 66);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transition: color 0.3s;
+    
+}
+
+.nav-links a:hover {
+    color: grey;
+    text-decoration: underline solid brown;
+}
+
+/* Search form */
+#search-form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+#search-form>img {
+    position: absolute;
+    right: 430px;
+    z-index: 1;
+}
+#search-form input {
+    padding: 8px 12px;
+    border-radius: 50px;
+    border: 1px solid #ccc;
+    width: 260px;
+    outline: none;
+    position: absolute;
+    right: 200px;
+    padding-left: 40px;
+    
+}
+
+/* Profile icon */
+#profile {
+    height: 30px;
+    cursor: pointer;
+    position: absolute;
+    right: 100px;
+    top:20px;
+}
+
+
+
+ 
+
+#pink{
+    background-color: rgb(251,246,238);
+    height: 500px;
+    margin-top: 100px
+}
+
+#leaf{
+    position: relative;
+
+}
+
+#dust{
+    position: relative;
+    left: 1210px;
+    top: 300px;
+}
+#round {
+    position: relative;
+    left: 450px;
+    top: 100px;
+    border: 4px solid red;
+    border-radius: 50%;
+}
+
+#wl{
+    font-size: 30px;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   position: relative;
+   left: 210px;
+   top: 140px;
+}
+#ls{
+    padding: 12px;
+    width: 150px;
+    color: white;
+    background-color: black;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border-radius:40px ;
+    position: relative;
+    top: 180px;
+    right: 10px;
+    cursor: pointer;
+
+}
